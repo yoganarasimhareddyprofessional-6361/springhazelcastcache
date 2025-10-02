@@ -1,4 +1,4 @@
-# 5. Spring Hazelcast as Cache
+# 6. Spring Hazelcast as Cache
 https://github.com/yoganarasimhareddyprofessional-6361/springhazelcastcache
 
 You may be thinking why i need to use hazelcast when i can use redis as cache already and what benifits i will get over redis here. below is brief on it
