@@ -1,0 +1,6 @@
+com/yog/test/springhazelcastcache/controller/CustomrsController.class
+com/yog/test/springhazelcastcache/repository/CustomrsRepository.class
+com/yog/test/springhazelcastcache/service/CustomrsService.class
+com/yog/test/springhazelcastcache/config/HazelcastConfiguration.class
+com/yog/test/springhazelcastcache/SpringRedisCacheVanillaApplication.class
+com/yog/test/springhazelcastcache/entity/Customrs.class
